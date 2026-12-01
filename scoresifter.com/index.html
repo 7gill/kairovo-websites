@@ -219,17 +219,30 @@
 <p class="numeral">IX.</p>
 <h2>Free.</h2>
 <p style="margin:18px 0 0;color:var(--ink);font-weight:500">Free, with no account and no subscription. Kairovo’s paid apps are bought once, too.</p>
-<p style="margin:12px 0 0;color:var(--ink-2)">Leave your email and the download starts straight away. I’ll only write about new versions of Score Sifter and new Kairovo apps. Unsubscribe any time.</p>
-<form id="get" class="signup" action="https://buttondown.com/api/emails/embed-subscribe/kairovo" method="post" target="_blank">
-<label for="email">Your email</label>
+<div id="get">
+<a id="dl" class="btn btn-accent btn-lg dl-btn" href="https://downloads.scoresifter.com/ScoreSifter.dmg">Download Score Sifter</a>
+<p class="fine">No email needed. The latest version, for macOS 14 Sonoma or later.</p>
+</div>
+<div id="after" class="after">
+<p class="after-title" role="status" tabindex="-1">Thanks — Score Sifter is downloading.</p>
+<p class="after-note">Open the disk image and drag Score Sifter into Applications. <a href="guide">Read the guide</a>. If nothing happened, <a href="https://downloads.scoresifter.com/ScoreSifter.dmg">download it again</a>.</p>
+<h3 class="after-h">More from Kairovo, for singers</h3>
+<ul class="more-apps">
+<li><a href="https://recitalatlas.com"><img src="images/recitalatlas-icon.svg" alt="" width="44" height="44"><span><b>Recital Atlas</b> <em>Mac · coming soon</em><br>Plans recitals and concerts: the repertoire, the performers, the running order and the timings.</span></a></li>
+<li><a href="https://ariadesk.com"><img src="images/ariadesk-icon.svg" alt="" width="44" height="44"><span><b>Aria Desk</b> <em>In development</em><br>Runs a vocal studio, with one teacher or several: students, lessons, repertoire and billing.</span></a></li>
+<li><a href="https://vocemetry.com"><img src="images/vocemetry-icon.svg" alt="" width="44" height="44"><span><b>Vocemetry</b> <em>iPhone · in testing</em><br>Shows what your voice is doing as you sing: a live pitch trace and a singer’s formant analyser.</span></a></li>
+</ul>
+<form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/kairovo" method="post" target="_blank">
+<label for="email">Want an email when a new Kairovo app comes out? <span class="optional">Optional</span></label>
 <div class="line">
 <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
 <input type="hidden" name="tag" value="score-sifter">
 <input type="hidden" name="embed" value="1">
-<button type="submit" class="btn btn-accent">Download Score Sifter</button>
+<button type="submit" class="btn btn-line">Keep me posted</button>
 </div>
-<p class="fine">Buttondown sends you one email to confirm; if you don’t, you’re not added. No tracking, and your email is never shared. <a href="privacy">Privacy</a></p>
+<p class="fine">Only news of new versions and new Kairovo apps. Buttondown sends one email to confirm; if you don’t, you’re not added. Your email is never shared. <a href="privacy">Privacy</a></p>
 </form>
+</div>
 </div>
 <div class="facts">
 <div>
@@ -362,15 +375,20 @@
   draw();
 })();
 
-// The download box: Buttondown's answer opens in a new tab (it may ask for a
-// CAPTCHA or a corrected address, so it is never hidden); this tab starts the
-// download. The file is public either way: the form is a request, not a lock.
+// The download box: the button is a plain link to the file, so it works with
+// no script at all (and then the panel below is simply always shown). With
+// script, the "thanks + other apps + optional email" panel stays hidden until
+// the download is clicked. No email is needed to download.
 // ScoreSifter.dmg is always the newest version (ScoreSifterMac's publish.sh
 // replaces it each release); it saves as ScoreSifter-<version>.dmg.
 (function () {
-  var DMG = "https://downloads.scoresifter.com/ScoreSifter.dmg";
-  document.getElementById("get").addEventListener("submit", function () {
-    setTimeout(function () { window.location.href = DMG; }, 400);
+  var after = document.getElementById("after");
+  after.hidden = true;
+  document.getElementById("dl").addEventListener("click", function () {
+    if (!after.hidden) return;
+    after.hidden = false;
+    var title = after.querySelector(".after-title");
+    setTimeout(function () { title.focus({ preventScroll: true }); after.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 50);
   });
 })();
 </script>

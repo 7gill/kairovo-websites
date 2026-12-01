@@ -47,7 +47,7 @@ All sites are static HTML. There's no framework, no build step and no npm.
 - The live sites each carry their own `site.css`. The placeholders load
   `design-system/kairovo-system.css` through jsDelivr.
 - No CMS, no database, no server. The one outside service is the
-  Buttondown signup form on scoresifter.com (below).
+  optional Buttondown signup form on scoresifter.com (below).
 
 ---
 
@@ -81,12 +81,16 @@ See BRANDING.md for colour and typography.
   feed, and downloads each one again to compare it byte for byte (wrangler
   4.151.0, after Derek's `wrangler login`). The steps are in
   ScoreSifterMac's `docs/RELEASE_CHECKLIST.md`.
-- **The email gate:** the form posts to Buttondown
-  (`buttondown.com/api/emails/embed-subscribe/kairovo`). That's **one list
-  shared by all Kairovo apps**. The download starts straight away, and
-  Buttondown sends one confirmation email (double opt-in). Only an email
-  address is asked for. The gate is a request, not a lock: the download
-  link itself is public.
+- **No email gate (since 2 Dec 2026).** The Download button is a plain
+  link to the DMG; no email is asked for. Clicking it reveals a thank-you
+  panel: install note, the other Kairovo apps (Recital Atlas, Aria Desk,
+  Vocemetry, icons copied into `scoresifter.com/images/`) and an
+  **optional** signup. Without JavaScript the panel is simply always shown.
+  Keep the app names, statuses and one-liners in step with kairovo.com.
+- **The optional signup** posts to Buttondown
+  (`buttondown.com/api/emails/embed-subscribe/kairovo`, tag `score-sifter`).
+  That's **one list shared by all Kairovo apps**, double opt-in: Buttondown
+  sends one confirmation email and only confirmed addresses join.
 
 ---
 

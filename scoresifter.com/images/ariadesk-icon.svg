@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="tri" x1="136" y1="1024" x2="136" y2="273" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0F1E26"></stop><stop offset="1" stop-color="#3D5A6C"></stop></linearGradient>
+<clipPath id="rc"><rect width="1024" height="1024" rx="236"></rect></clipPath>
+</defs>
+<rect width="1024" height="1024" rx="236" fill="#1C1B18"></rect>
+<polygon points="0,1024 0,136 888,1024" fill="url(#tri)" opacity="0.42" clip-path="url(#rc)"></polygon>
+<!-- End-repeat, bolder (step 4 follow-up): thick bar 125 → 170, thin bar 36 → 50, dots r 50 → 64 (glyph units), re-centred. -->
+<g transform="translate(392.4 792.0) scale(0.5600)" fill="#D5E2E8">
+<path d="M203 0L203-1000L153-1000L153 0ZM440-1000L270-1000L270 0L440 0Z"></path>
+<circle cx="51" cy="-630" r="64"></circle>
+<circle cx="51" cy="-378" r="64"></circle>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="tri" x1="136" y1="1024" x2="136" y2="273" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#120828"></stop><stop offset="1" stop-color="#4A1A8F"></stop></linearGradient>
+<clipPath id="rc"><rect width="1024" height="1024" rx="236"></rect></clipPath>
+</defs>
+<rect width="1024" height="1024" rx="236" fill="#1C1B18"></rect>
+<polygon points="0,1024 0,136 888,1024" fill="url(#tri)" opacity="0.42" clip-path="url(#rc)"></polygon>
+<!-- Fermata (12% larger than v1, matching the coda and natural at 60 px): an engraved arc, thickest at the top (76) tapering to blunt rounded ends (30), over a dot; centred like the other glyphs. -->
+<g fill="#E4CCFF" transform="translate(512 516) scale(1.12) translate(-512 -516)">
+<path d="M 250,640 A 262,262 0 0 1 774,640 L 744,640 A 232,186 0 0 0 280,640 Z"></path>
+<circle cx="265" cy="640" r="15"></circle>
+<circle cx="759" cy="640" r="15"></circle>
+<circle cx="512" cy="596" r="46"></circle>
+</g>
+</svg>

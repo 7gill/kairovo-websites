@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="tri" x1="136" y1="1024" x2="136" y2="273" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3D1A20"></stop><stop offset="1" stop-color="#7A3A46"></stop></linearGradient>
+<clipPath id="rc"><rect width="1024" height="1024" rx="236"></rect></clipPath>
+</defs>
+<rect width="1024" height="1024" rx="236" fill="#1C1B18"></rect>
+<polygon points="0,1024 0,136 888,1024" fill="url(#tri)" opacity="0.42" clip-path="url(#rc)"></polygon>
+<g transform="translate(268.8 701.2) scale(0.5114)"><path fill="#F2D9DE" d="M937-400L818-400C808-588 668-739 506-752L506-881C506-894 495-898 482-898C469-898 458-894 458-881L458-752C296-739 157-589 146-400L14-400C0-400-4-389-4-376C-4-363 0-352 14-352L146-352C157-165 296-13 458 0L458 140C458 154 469 158 482 158C495 158 506 154 506 140L506 0C668-13 808-165 818-352L937-352C951-352 955-363 955-376C955-389 951-400 937-400ZM653-400L506-400L506-696C646-684 653-562 653-400ZM458-696L458-400L316-400C316-562 316-684 458-696ZM316-352L458-352L458-48C329-63 317-198 316-352ZM506-48L506-352L653-352C650-199 631-63 506-48Z"></path></g>
+</svg>

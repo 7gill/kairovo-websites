@@ -220,6 +220,22 @@ h1, h2, h3 { text-wrap: balance; }
 .signup button { min-height: 48px; font-size: 16px; padding: 12px 22px; }
 .fine { margin: 4px 0 0; font-size: 13px; color: var(--ink-3); }
 .fine a { color: var(--ink-3); }
+.dl-btn { margin-top: 26px; }
+#get .fine { margin-top: 10px; }
+.after { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--rule); max-width: 520px; }
+.after[hidden] { display: none; }
+.after-title { margin: 0; font-family: var(--display); font-size: 24px; line-height: 1.25; color: var(--ink); outline: none; }
+.after-note { margin: 8px 0 0; font-size: 15px; color: var(--ink-2); }
+.after-h { margin: 28px 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.more-apps { list-style: none; margin: 0; padding: 0; }
+.more-apps li + li { border-top: 1px solid var(--rule); }
+.more-apps a { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; color: var(--ink-2); text-decoration: none; font-size: 15px; line-height: 1.45; }
+.more-apps a:hover b { text-decoration: underline; }
+.more-apps img { flex: 0 0 44px; border-radius: 10px; }
+.more-apps b { color: var(--ink); font-weight: 600; }
+.more-apps em { font-style: normal; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); margin-left: 6px; }
+.after .signup { margin-top: 24px; }
+.optional { font-weight: 400; color: var(--ink-3); margin-left: 4px; }
 .facts h3 { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 .facts p { margin: 0; font-size: 16px; color: var(--ink-2); }
 
